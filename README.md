@@ -6,7 +6,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-vivekbhange.tech-FF4081?style=for-the-badge&logo=firefox&logoColor=white)](https://vivekbhange.tech)
 [![Hire me](https://img.shields.io/badge/Hire_Me-Services-00C853?style=for-the-badge&logo=handshake&logoColor=white)](https://vivekbhange.tech/services/)
-[![Personal](https://img.shields.io/badge/Personal-@vivek-bhange-181717?style=for-the-badge&logo=github)](https://github.com/vivek-bhange)
+[![Personal](https://img.shields.io/badge/Personal-@vivek--bhange-181717?style=for-the-badge&logo=github)](https://github.com/vivek-bhange)
 
 <a href="https://vivekbhange.tech/work/claude-code-skill-packs/"><img src="https://vivekbhange.tech/uploads/oss-skill-packs.webp" width="720" alt="13 skill packs for Claude Code: 80 skills, 36 agents"/></a>
 
