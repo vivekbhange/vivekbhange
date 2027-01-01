@@ -57,7 +57,7 @@ I got tired of AI that writes code and never checks it. So I built **skill packs
 
 ---
 
-## `🖍️ Desktop app`
+## `🖍️ Agent app`
 
 **[bluepencil](https://github.com/vivekbhange/bluepencil)**: hand a task to an AI coding agent. It works on a copy of your project, asks before risky steps, and nothing reaches your files until you approve it. It runs on your own computer. [Read how it was tested ↗](https://vivekbhange.tech/blog/four-attack-rounds-on-an-ai-agent-safety-gate/)
 
