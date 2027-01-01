@@ -2,7 +2,7 @@
 
 # `< open source by Vivek Bhange />`
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=00F5FF&center=true&vCenter=true&width=700&lines=13+Claude+Code+skill+packs;80+skills+%C2%B7+36+agents;7+browser+tools+that+never+upload+your+files;MIT+licensed.+Go+build+something.)](https://vivekbhange.tech/work/)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=00F5FF&center=true&vCenter=true&width=700&lines=13+Claude+Code+skill+packs;80+skills+%C2%B7+36+agents;11+browser+tools+that+never+upload+your+files;MIT+licensed.+Go+build+something.)](https://vivekbhange.tech/work/)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-vivekbhange.tech-FF4081?style=for-the-badge&logo=firefox&logoColor=white)](https://vivekbhange.tech)
 [![Hire me](https://img.shields.io/badge/Hire_Me-Services-00C853?style=for-the-badge&logo=handshake&logoColor=white)](https://vivekbhange.tech/services/)
@@ -57,6 +57,12 @@ I got tired of AI that writes code and never checks it. So I built **skill packs
 
 ---
 
+## `🖍️ Desktop app`
+
+**[bluepencil](https://github.com/vivekbhange/bluepencil)**: hand a task to an AI coding agent. It works on a copy of your project, asks before risky steps, and nothing reaches your files until you approve it. It runs on your own computer. [Read how it was tested ↗](https://vivekbhange.tech/blog/four-attack-rounds-on-an-ai-agent-safety-gate/)
+
+---
+
 ## `🧰 Browser tools (nothing is uploaded)`
 
 | | Tool | Try it |
@@ -68,6 +74,10 @@ I got tired of AI that writes code and never checks it. So I built **skill packs
 | 🧪 | [html-playground](https://github.com/vivekbhange/html-playground): HTML, CSS, JS with live preview | [Open ↗](https://vivekbhange.tech/tools/html/) |
 | 🔧 | [dev-tools](https://github.com/vivekbhange/dev-tools): JSON, JWT, regex, cron, diff | [Open ↗](https://vivekbhange.tech/tools/devtools/) |
 | ⚡ | [pagespeed](https://github.com/vivekbhange/pagespeed): Core Web Vitals checker | [Open ↗](https://vivekbhange.tech/tools/pagespeed/) |
+| 🎨 | [color-tools](https://github.com/vivekbhange/color-tools): convert, check contrast, build palettes | [Open ↗](https://color.vivekbhange.tech/) |
+| ✂️ | [svg-tools](https://github.com/vivekbhange/svg-tools): shrink an SVG, export PNG or React | [Open ↗](https://svg.vivekbhange.tech/) |
+| 🔳 | [qr-generator](https://github.com/vivekbhange/qr-generator): QR codes that never expire | [Open ↗](https://qr.vivekbhange.tech/) |
+| ⭐ | [favicon-generator](https://github.com/vivekbhange/favicon-generator): every icon size from one image | [Open ↗](https://favicon.vivekbhange.tech/) |
 
 ---
 
